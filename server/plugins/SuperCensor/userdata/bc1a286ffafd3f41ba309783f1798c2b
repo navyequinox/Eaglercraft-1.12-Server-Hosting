@@ -1,0 +1,6 @@
+PenaltyPoints: 0
+PunishmentList:
+- WarnPlayer
+- KickPlayer
+- TempmutePlayer
+PushmentList: []
